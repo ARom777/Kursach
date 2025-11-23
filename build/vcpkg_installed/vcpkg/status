@@ -1,0 +1,46 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4d75d6b1fef2392fe0bef85796c295bda5363876e4162546e1b7974d55dfc74c
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 84011756e153979d9f7f6c5c99e2c5a26929a98e52b9e40ce4f3aef100122523
+Status: install ok installed
+
+Package: open62541
+Version: 1.4.14
+Depends: open62541, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 3b7249b1f9417edbdadc283bcc2f879376c3ef2b25a627ac7b9d19974c1e3110
+Description: open62541 is an open source C (C99) implementation of OPC UA licensed under the Mozilla Public License v2.0.
+Default-Features: methodcalls, subscriptions, subscriptions-events
+Status: install ok installed
+
+Package: open62541
+Feature: methodcalls
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable the Method service set
+Status: install ok installed
+
+Package: open62541
+Feature: subscriptions
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable subscriptions support
+Status: install ok installed
+
+Package: open62541
+Feature: subscriptions-events
+Depends: open62541
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable event monitoring
+Status: install ok installed
+

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Kursach/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
